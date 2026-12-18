@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#0b0b0c"/>
+
+  <!-- Cartographic Coordinate Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="750"/>
+    <line x1="400" y1="0" x2="400" y2="750"/>
+    <line x1="600" y1="0" x2="600" y2="750"/>
+    <line x1="800" y1="0" x2="800" y2="750"/>
+    <line x1="1000" y1="0" x2="1000" y2="750"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+  </g>
+
+  <!-- Topographic Elevation Contour Lines -->
+  <g fill="none" stroke="#ffffff">
+    <path d="M -40 480 C 180 430, 260 220, 480 210 C 710 200, 820 350, 1020 300 C 1130 275, 1180 220, 1240 190" stroke-opacity="0.16" stroke-width="1.2"/>
+    <path d="M -40 540 C 190 500, 290 280, 500 268 C 720 256, 840 410, 1040 362 C 1140 338, 1190 290, 1240 260" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M -40 600 C 210 560, 320 340, 520 326 C 740 312, 860 468, 1060 422 C 1150 400, 1200 355, 1240 330" stroke-opacity="0.14" stroke-width="1.2"/>
+
+    <!-- Closed Hill Contours -->
+    <path d="M 380 390 C 370 310, 470 255, 565 275 C 660 295, 695 385, 635 450 C 575 515, 390 470, 380 390 Z" stroke-opacity="0.34" stroke-width="1.4"/>
+    <path d="M 425 386 C 420 335, 485 298, 550 312 C 615 326, 635 386, 595 426 C 555 466, 430 437, 425 386 Z" stroke-opacity="0.48" stroke-width="1.4"/>
+    <path d="M 472 380 C 470 355, 505 338, 540 346 C 575 354, 582 384, 562 404 C 542 424, 474 405, 472 380 Z" stroke-opacity="0.7" stroke-width="1.5"/>
+  </g>
+
+  <!-- Spatial Polygon Monitoring Zone -->
+  <polygon points="518,374 795,280 915,432 695,512" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <!-- Telemetry Pins & Range Circles -->
+  <g>
+    <circle cx="518" cy="374" r="42" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <circle cx="518" cy="374" r="9" fill="#ffffff"/>
+
+    <circle cx="795" cy="280" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.3"/>
+    <circle cx="795" cy="280" r="7" fill="#ffffff"/>
+
+    <circle cx="915" cy="432" r="22" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <circle cx="915" cy="432" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"/>
+
+    <circle cx="695" cy="512" r="22" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <circle cx="695" cy="512" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-width="2"/>
+  </g>
+
+  <!-- Compass Crosshair in Top Right -->
+  <g transform="translate(1065, 115)" stroke="#ffffff" stroke-opacity="0.45">
+    <circle r="32" fill="none" stroke-width="1"/>
+    <line x1="0" y1="-42" x2="0" y2="42" stroke-width="1"/>
+    <line x1="-42" y1="0" x2="42" y2="0" stroke-width="1"/>
+    <polygon points="0,-24 5,-6 -5,-6" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <text x="80" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">WEB GIS // TOPOGRAPHIC SPATIAL TELEMETRY</text>
+  <text x="1030" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">08 / 2026</text>
+</svg>

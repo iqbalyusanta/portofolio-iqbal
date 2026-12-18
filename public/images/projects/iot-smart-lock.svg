@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <pattern id="pcb-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#ffffff" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="#0b0b0c"/>
+  <rect width="1200" height="750" fill="url(#pcb-grid)"/>
+
+  <!-- Circuit Traces connecting Left PCB to Right Lock Unit -->
+  <g stroke="#ffffff" fill="none" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M 380 280 L 490 280 L 540 330 L 635 330"/>
+    <path d="M 380 320 L 470 320 L 520 370 L 635 370"/>
+    <path d="M 380 360 L 450 360 L 500 410 L 635 410"/>
+    <path d="M 380 400 L 430 400 L 480 450 L 635 450"/>
+  </g>
+
+  <!-- Left: Microcontroller Module Blueprint -->
+  <g transform="translate(120, 180)">
+    <rect width="260" height="390" rx="14" fill="#131316" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.5"/>
+    <!-- Mounting holes -->
+    <circle cx="24" cy="24" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-opacity="0.4"/>
+    <circle cx="236" cy="24" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-opacity="0.4"/>
+    <circle cx="24" cy="366" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-opacity="0.4"/>
+    <circle cx="236" cy="366" r="6" fill="#0b0b0c" stroke="#ffffff" stroke-opacity="0.4"/>
+
+    <!-- MCU Chip -->
+    <rect x="74" y="110" width="112" height="112" rx="10" fill="#1d1d21" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="96" y="132" width="68" height="68" rx="4" fill="#0e0e10" stroke="#ffffff" stroke-opacity="0.2"/>
+    <circle cx="110" cy="146" r="3" fill="#ffffff" fill-opacity="0.6"/>
+
+    <!-- Pin Headers -->
+    <g fill="#ffffff" fill-opacity="0.55">
+      <circle cx="40" cy="100" r="4"/><circle cx="40" cy="126" r="4"/><circle cx="40" cy="152" r="4"/><circle cx="40" cy="178" r="4"/>
+      <circle cx="40" cy="204" r="4"/><circle cx="40" cy="230" r="4"/><circle cx="40" cy="256" r="4"/><circle cx="40" cy="282" r="4"/>
+    </g>
+
+    <!-- Wi-Fi / Antenna meander -->
+    <path d="M 88 46 L 88 68 L 106 68 L 106 46 L 124 46 L 124 68 L 142 68 L 142 46 L 160 46" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2"/>
+    <rect x="74" y="274" width="112" height="44" rx="6" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.2"/>
+  </g>
+
+  <!-- Right: Dieter Rams Minimalist Smart Lock Escutcheon -->
+  <g transform="translate(635, 118)">
+    <!-- NFC Proximity Field Rings -->
+    <circle cx="215" cy="255" r="215" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+    <circle cx="215" cy="255" r="165" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+
+    <!-- Lock Body -->
+    <rect x="105" y="42" width="220" height="426" rx="34" fill="#151518" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.6"/>
+    <rect x="122" y="59" width="186" height="392" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+
+    <!-- Top NFC Sensor Pad -->
+    <circle cx="215" cy="145" r="38" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.4"/>
+    <path d="M 197 145 A 18 18 0 0 1 233 145" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 205 145 A 10 10 0 0 1 225 145" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="215" cy="147" r="3" fill="#ffffff"/>
+
+    <!-- 3x4 Tactile Keypad Matrix -->
+    <g fill="#ffffff">
+      <circle cx="170" cy="232" r="7" fill-opacity="0.75"/><circle cx="215" cy="232" r="7" fill-opacity="0.75"/><circle cx="260" cy="232" r="7" fill-opacity="0.75"/>
+      <circle cx="170" cy="274" r="7" fill-opacity="0.75"/><circle cx="215" cy="274" r="7" fill-opacity="0.75"/><circle cx="260" cy="274" r="7" fill-opacity="0.75"/>
+      <circle cx="170" cy="316" r="7" fill-opacity="0.75"/><circle cx="215" cy="316" r="7" fill-opacity="0.75"/><circle cx="260" cy="316" r="7" fill-opacity="0.75"/>
+      <circle cx="170" cy="358" r="7" fill-opacity="0.3"/><circle cx="215" cy="358" r="7" fill-opacity="0.75"/><circle cx="260" cy="358" r="7" fill-opacity="0.95"/>
+    </g>
+
+    <!-- Door Bolt Actuator Indicator -->
+    <rect x="325" y="210" width="66" height="46" rx="6" fill="#ffffff"/>
+    <line x1="342" y1="224" x2="342" y2="242" stroke="#0b0b0c" stroke-width="2"/>
+    <line x1="356" y1="224" x2="356" y2="242" stroke="#0b0b0c" stroke-width="2"/>
+  </g>
+
+  <text x="120" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">EMBEDDED IOT // SMART ACCESS HARDWARE</text>
+  <text x="1030" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">06 / 2025</text>
+</svg>

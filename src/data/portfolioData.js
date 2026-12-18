@@ -1,0 +1,411 @@
+import { Sparkles, Code2, Cpu, Palette, Users } from 'lucide-react';
+
+// --- DAFTAR 21 KEAHLIAN LENGKAP ---
+export const INITIAL_SKILLS = [
+  // Teknologi & Pemrograman
+  { id: 's1', name: 'Teknologi Informatika', category: 'teknologi' },
+  { id: 's2', name: 'Teknologi Informasi', category: 'teknologi' },
+  { id: 's3', name: 'Pengembangan Web', category: 'teknologi' },
+  { id: 's4', name: 'Python (Bahasa Pemrograman)', category: 'teknologi' },
+  { id: 's5', name: 'HTML', category: 'teknologi' },
+  { id: 's6', name: 'Django', category: 'teknologi' },
+  { id: 's7', name: 'JavaScript', category: 'teknologi' },
+  { id: 's8', name: 'Analisis Data', category: 'teknologi' },
+  { id: 's9', name: 'Logika', category: 'teknologi' },
+  // IoT & Robotika
+  { id: 's10', name: 'IoT & Robotika', category: 'iot' },
+  // Desain & Kreatif
+  { id: 's11', name: 'Desain Web', category: 'desain' },
+  { id: 's12', name: 'Desain', category: 'desain' },
+  { id: 's13', name: 'Desain Logo', category: 'desain' },
+  { id: 's14', name: 'Figma', category: 'desain' },
+  // Bisnis & Soft Skills
+  { id: 's15', name: 'Public Speaking', category: 'softskills' },
+  { id: 's16', name: 'Kerja Tim', category: 'softskills' },
+  { id: 's17', name: 'Kepemimpinan Tim', category: 'softskills' },
+  { id: 's18', name: 'Pengembangan Tim', category: 'softskills' },
+  { id: 's19', name: 'Pemecahan Masalah', category: 'softskills' },
+  { id: 's20', name: 'Pemasaran Digital', category: 'softskills' },
+  { id: 's21', name: 'Kepemimpinan', category: 'softskills' },
+];
+
+export const SKILL_CATEGORIES = [
+  { id: 'semua', label: 'Semua', icon: Sparkles },
+  { id: 'teknologi', label: 'Teknologi & Kode', icon: Code2 },
+  { id: 'iot', label: 'IoT & Robotika', icon: Cpu },
+  { id: 'desain', label: 'Desain & Kreatif', icon: Palette },
+  { id: 'softskills', label: 'Bisnis & Soft Skills', icon: Users },
+];
+
+// --- DATA "KARYA YANG BICARA." (9 PROYEK) ---
+export const PROJECTS_DATA = [
+  {
+    id: 1,
+    number: '01',
+    title: 'AI Quest',
+    category: 'AI & Web Development',
+    year: '2026',
+    role: 'AI & Web Developer',
+    image: '/images/projects/ai-quest.svg',
+    visualMotif: 'node-graph',
+    summary:
+      'Platform web interaktif berbasis kecerdasan buatan yang dirancang untuk memberikan pengalaman eksplorasi dan pembelajaran adaptif.',
+    highlights: [
+      'Integrasi logika kecerdasan buatan langsung ke dalam antarmuka web.',
+      'Desain alur interaksi yang intuitif dan responsif bagi pengguna.',
+      'Dibangun dengan arsitektur web modern yang efisien dan terukur.',
+    ],
+    tags: ['AI & Web Development', 'Python', 'JavaScript', 'HTML'],
+  },
+  {
+    id: 2,
+    number: '02',
+    title: 'Time Attack Collector',
+    category: 'Unity & Game Development',
+    year: '2026',
+    role: 'Game Developer (Unity)',
+    image: '/images/projects/time-attack.svg',
+    visualMotif: 'chronometer',
+    summary:
+      'Game berbasis Unity dengan mekanik pengumpulan item cepat melawan batas waktu yang menguji refleks dan strategi pemain.',
+    highlights: [
+      'Pengembangan mekanik gameplay, sistem skor, dan timer di Unity.',
+      'Optimasi pergerakan karakter dan fisika permainan agar terasa responsif.',
+      'Dirancang dengan antarmuka HUD yang jelas dan mudah dipahami.',
+    ],
+    tags: ['Unity & Game Development', 'Logika', 'Desain'],
+  },
+  {
+    id: 3,
+    number: '03',
+    title: 'RPG Code Hunter',
+    category: 'Game Development',
+    year: '2025',
+    role: 'Game Developer & Designer',
+    image: '/images/projects/rpg-code-hunter.svg',
+    visualMotif: 'labyrinth',
+    summary:
+      'Game RPG edukatif yang memadukan petualangan dengan tantangan pemrograman dan logika untuk melatih pemecahan masalah.',
+    highlights: [
+      'Konsep gamifikasi untuk memahami logika pemrograman secara menyenangkan.',
+      'Perancangan alur cerita, karakter, dan sistem misi interaktif.',
+      'Melatih kemampuan analisis dan pemecahan masalah secara bertahap.',
+    ],
+    tags: ['Game Development', 'Logika', 'Pemecahan Masalah'],
+  },
+  {
+    id: 4,
+    number: '04',
+    title: 'Ruang Informatika',
+    category: 'Educational Technology',
+    year: '2025',
+    role: 'EdTech Developer & Pendidik',
+    image: '/images/projects/ruang-informatika.svg',
+    visualMotif: 'curriculum-grid',
+    summary:
+      'Platform teknologi pendidikan yang menyediakan ruang belajar terpadu untuk materi Teknologi Informatika, pemrograman, dan kolaborasi.',
+    highlights: [
+      'Penyusunan materi terstruktur yang mudah diakses oleh peserta didik.',
+      'Mendukung pembelajaran interaktif berbasis proyek dan diskusi.',
+      'Menggabungkan pendekatan pedagogi S.Pd. dengan teknologi web modern.',
+    ],
+    tags: ['Educational Technology', 'Teknologi Informatika', 'Pengembangan Web'],
+  },
+  {
+    id: 5,
+    number: '05',
+    title: 'AI Agent Anak Kost Hemat',
+    category: 'AI Agent',
+    year: '2026',
+    role: 'AI Agent Developer',
+    image: '/images/projects/anak-kost-hemat.svg',
+    visualMotif: 'budget-matrix',
+    summary:
+      'Asisten cerdas berbasis AI Agent yang membantu anak kost merencanakan anggaran harian, rekomendasi makan hemat, dan pengelolaan keuangan.',
+    highlights: [
+      'Otomasi analisis kebutuhan harian dan simulasi pengeluaran hemat.',
+      'Interaksi percakapan yang praktis dan mudah dipahami.',
+      'Solusi nyata berbasis kecerdasan buatan untuk kehidupan sehari-hari.',
+    ],
+    tags: ['AI Agent', 'Python', 'Analisis Data', 'Pemecahan Masalah'],
+  },
+  {
+    id: 6,
+    number: '06',
+    title: 'IoT Smart Lock Door',
+    category: 'Internet of Things',
+    year: '2025',
+    role: 'IoT & Robotics Developer',
+    image: '/images/projects/iot-smart-lock.svg',
+    visualMotif: 'circuit-lock',
+    summary:
+      'Sistem penguncian pintu pintar berbasis Internet of Things yang meningkatkan keamanan akses melalui kendali dan pemantauan otomatis.',
+    highlights: [
+      'Integrasi mikrokontroler, aktuator kunci, dan sistem kontrol otomatis.',
+      'Logika autentikasi akses yang aman dan responsif.',
+      'Purwarupa perangkat keras terpadu dengan pendekatan IoT & Robotika.',
+    ],
+    tags: ['Internet of Things', 'IoT & Robotika', 'Logika'],
+  },
+  {
+    id: 7,
+    number: '07',
+    title: 'Big Data Processing & Customer Segmentation PLN',
+    category: 'Data Processing',
+    year: '2025',
+    role: 'Data Processing Analyst',
+    image: '/images/projects/big-data-pln.svg',
+    visualMotif: 'cluster-scatter',
+    summary:
+      'Pengolahan data skala besar dan segmentasi pelanggan PLN untuk menghasilkan wawasan pola konsumsi dan pengelompokan yang akurat.',
+    highlights: [
+      'Pipeline pemrosesan dan pembersihan data pelanggan secara terstruktur.',
+      'Segmentasi berbasis analisis data untuk mendukung pengambilan keputusan.',
+      'Visualisasi temuan utama agar mudah dipahami oleh pemangku kepentingan.',
+    ],
+    tags: ['Data Processing', 'Analisis Data', 'Python'],
+  },
+  {
+    id: 8,
+    number: '08',
+    title: 'Web-Based GIS Mapping & Monitoring',
+    category: 'GIS & Web Development',
+    year: '2026',
+    role: 'GIS & Web Developer',
+    image: '/images/projects/gis-mapping.svg',
+    visualMotif: 'topographic',
+    summary:
+      'Aplikasi pemetaan dan pemantauan berbasis Geographic Information System (GIS) pada web untuk visualisasi data spasial secara interaktif.',
+    highlights: [
+      'Integrasi peta digital interaktif langsung di dalam browser.',
+      'Pemantauan titik lokasi dan informasi wilayah secara terpusat.',
+      'Antarmuka web responsif yang memudahkan analisis data geografis.',
+    ],
+    tags: ['GIS & Web Development', 'Pengembangan Web', 'Analisis Data'],
+  },
+  {
+    id: 9,
+    number: '09',
+    title: 'SEA Teacher',
+    category: 'International Education',
+    year: '2025',
+    role: 'International Teaching Delegate',
+    image: '/images/projects/sea-teacher.svg',
+    visualMotif: 'meridian',
+    summary:
+      'Program pertukaran dan praktik mengajar internasional SEA Teacher yang mengasah kemampuan pedagogi, komunikasi global, dan kepemimpinan.',
+    highlights: [
+      'Pengalaman mengajar dan berkolaborasi dalam lingkungan pendidikan internasional.',
+      'Penguatan keterampilan public speaking, kerja tim, dan adaptasi budaya.',
+      'Implementasi metode pembelajaran kreatif di kelas lintas negara.',
+    ],
+    tags: ['International Education', 'Public Speaking', 'Kepemimpinan Tim', 'Kerja Tim'],
+  },
+];
+
+export const PROJECT_FILTERS = [
+  'Semua',
+  'AI & Web Development',
+  'Unity & Game Development',
+  'Game Development',
+  'Educational Technology',
+  'AI Agent',
+  'Internet of Things',
+  'Data Processing',
+  'GIS & Web Development',
+  'International Education',
+];
+
+// --- DATA "TERUS BERGERAK, TERUS BERKARYA." ---
+export const EDUCATION_DATA = [
+  {
+    year: 'Lulusan S.Pd.',
+    title: 'Sarjana Pendidikan (S.Pd.) — Informatika',
+    place: 'Universitas Muhammadiyah Surakarta, Indonesia',
+    desc: 'Fokus pada pengembangan web, pedagogi teknologi, logika pemrograman, serta inovasi media pembelajaran berbasis IoT & robotika.',
+  },
+  {
+    year: 'Berkelanjutan',
+    title: 'Sertifikasi & Riset Pengembangan Diri',
+    place: 'Dicoding, Cisco Networking Academy & SEAMEO',
+    desc: 'Menyelesaikan sertifikasi SOLID OOP, Python Essentials 2, HTML/CSS/JavaScript Essentials, serta praktik mengajar internasional SEA Teacher.',
+  },
+];
+
+export const EXPERIENCE_ACCORDION = [
+  {
+    id: 'exp1',
+    year: '2025 — Sekarang',
+    role: 'Pendidik & Pengembang Teknologi',
+    org: 'Ruang Informatika & EdTech',
+    summary:
+      'Mengintegrasikan pendekatan pedagogi S.Pd. dengan pengembangan aplikasi web, AI, dan media pembelajaran interaktif.',
+    points: [
+      'Merancang platform belajar Ruang Informatika untuk materi pemrograman dan logika.',
+      'Membimbing pengembangan proyek berbasis IoT, Robotika, dan Game Development.',
+      'Menerapkan komunikasi efektif dan kepemimpinan tim dalam kolaborasi pendidikan.',
+    ],
+  },
+  {
+    id: 'exp2',
+    year: '2025 — 2026',
+    role: 'International Teaching Delegate (Batch 11)',
+    org: 'SEAMEO — SEA Teacher Program',
+    summary:
+      'Menyelesaikan program pertukaran dan praktik mengajar pre-service tingkat Asia Tenggara sebagai perwakilan Universitas Muhammadiyah Surakarta.',
+    points: [
+      'Melaksanakan praktik mengajar di lingkungan sekolah internasional dengan pendekatan kreatif.',
+      'Mengasah kemampuan public speaking, kerja tim, dan pemecahan masalah lintas budaya.',
+    ],
+  },
+  {
+    id: 'exp3',
+    year: '2024 — 2026',
+    role: 'Web, AI & IoT Developer',
+    org: 'Proyek Mandiri & Kolaborasi',
+    summary:
+      'Mengembangkan berbagai solusi digital mulai dari AI Quest, Web-Based GIS, pengolahan big data PLN, hingga IoT Smart Lock Door.',
+    points: [
+      'Membangun antarmuka web modern dan responsif menggunakan HTML, JavaScript, Python, dan Django.',
+      'Mengolah dan memvisualisasikan data skala besar untuk kebutuhan analisis dan segmentasi pelanggan.',
+    ],
+  },
+];
+
+// --- DATA "CREDENTIALS" (6 SERTIFIKAT RESMI DARI PDF) ---
+export const CERTIFICATES_DATA = [
+  {
+    id: 'c1',
+    image: '/images/certificates/c1.svg',
+    code: 'SEAMEO-2026-0184',
+    serialNumber: 'SEAMEO/2026/11th/Batch/Pre/Service/Accomplishment000184',
+    title: 'SEA Teacher Exchange Programme (11th Batch)',
+    subtitle: 'Pre-Service Student Teacher Exchange in Southeast Asia',
+    issuer: 'SEAMEO Secretariat',
+    partner: 'Universitas Muhammadiyah Surakarta, Indonesia',
+    year: '2025–2026',
+    issuedDate: '30 April 2026',
+    validUntil: 'Seumur Hidup',
+    signatory: 'Datuk Dr Habibah Abdul Rahim — Director, SEAMEO Secretariat',
+    category: 'International Education',
+    verifyUrl:
+      'http://ecertificate.seameo.org/verify?certificate_no=SEAMEO/2026/11th/Batch/Pre/Service/Accomplishment000184',
+    accentLabel: 'Certificate of Accomplishment',
+    competencies: [
+      'Praktik mengajar pre-service internasional di Asia Tenggara (Batch 11).',
+      'Komunikasi lintas budaya, manajemen kelas internasional, dan kolaborasi pedagogis.',
+      'Delegasi resmi Universitas Muhammadiyah Surakarta, Indonesia.',
+    ],
+  },
+  {
+    id: 'c2',
+    image: '/images/certificates/c2.svg',
+    code: '2VX3RK19JZYQ',
+    serialNumber: '2VX3RK19JZYQ',
+    title: 'Belajar Prinsip Pemrograman SOLID',
+    subtitle: 'Sertifikat Kompetensi Kelulusan • 15 Jam Pembelajaran',
+    issuer: 'Dicoding Indonesia',
+    partner: 'Dicoding Academy',
+    year: '2024',
+    issuedDate: '08 Juni 2024',
+    validUntil: '08 Juni 2027',
+    signatory: 'Narenda Wicaksono — Chief Executive Officer, Dicoding Indonesia',
+    category: 'Software Architecture',
+    verifyUrl: 'https://www.dicoding.com/certificates/2VX3RK19JZYQ',
+    accentLabel: 'Sertifikat Kompetensi',
+    competencies: [
+      'Object-Oriented Programming (OOP): Inheritance, Encapsulation, Abstraction, Polymorphism.',
+      'Relasi OOP: Association, Aggregation, Composition, Dependency, Generalization & Implementation.',
+      'Software Design Principle: menghindari rigidity, fragility, dan immobility.',
+      '5 Prinsip S.O.L.I.D: Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.',
+    ],
+  },
+  {
+    id: 'c3',
+    image: '/images/certificates/c3.svg',
+    code: 'CISCO-PY2-2024',
+    serialNumber: 'Cisco NetAcad × OpenEDG Python Institute',
+    title: 'Python Essentials 2',
+    subtitle: 'Statement of Achievement • PCAP Preparation Track',
+    issuer: 'Cisco Networking Academy',
+    partner: 'OpenEDG Python Institute',
+    year: '2024',
+    issuedDate: '01 April 2024',
+    validUntil: 'Seumur Hidup',
+    signatory: 'Laura Quintana — VP & General Manager, Cisco Networking Academy',
+    category: 'Programming',
+    verifyUrl: null,
+    accentLabel: 'Statement of Achievement',
+    competencies: [
+      'Desain, pengembangan, debugging, dan refactoring program Python 3 multi-modul.',
+      'Analisis serta pemodelan masalah nyata menggunakan kategori OOP.',
+      'Pemanfaatan Python untuk aplikasi sehari-hari, termasuk aktivitas IoT & DIY.',
+      'Kesiapan sertifikasi lanjutan PCAP – Certified Associate in Python Programming.',
+    ],
+  },
+  {
+    id: 'c4',
+    image: '/images/certificates/c4.svg',
+    code: 'UMS-JS1-2025',
+    serialNumber: 'Cisco NetAcad × JS Institute × UMS',
+    title: 'JavaScript Essentials 1',
+    subtitle: 'Certificate of Completion • Web Logic & Scripting',
+    issuer: 'Cisco Networking Academy',
+    partner: 'JS Institute & Universitas Muhammadiyah Surakarta',
+    year: '2025',
+    issuedDate: '24 Oktober 2025',
+    validUntil: 'Seumur Hidup',
+    signatory: 'Arif Setiawan — Instructor, Universitas Muhammadiyah Surakarta',
+    category: 'Web Development',
+    verifyUrl: null,
+    accentLabel: 'Course Certificate',
+    competencies: [
+      'Fundamental sintaks JavaScript modern, struktur kontrol, fungsi, dan struktur data.',
+      'Pengembangan logika interaktif sisi klien untuk aplikasi web modern.',
+      'Pemecahan masalah algoritmik dan penanganan error dalam skrip browser.',
+    ],
+  },
+  {
+    id: 'c5',
+    image: '/images/certificates/c5.svg',
+    code: 'UMS-CSS-2025',
+    serialNumber: 'Cisco NetAcad × JS Institute × UMS',
+    title: 'CSS Essentials',
+    subtitle: 'Certificate of Completion • Responsive Layout & Styling',
+    issuer: 'Cisco Networking Academy',
+    partner: 'JS Institute & Universitas Muhammadiyah Surakarta',
+    year: '2025',
+    issuedDate: '22 Oktober 2025',
+    validUntil: 'Seumur Hidup',
+    signatory: 'Arif Setiawan — Instructor, Universitas Muhammadiyah Surakarta',
+    category: 'Web Design',
+    verifyUrl: null,
+    accentLabel: 'Course Certificate',
+    competencies: [
+      'Tata letak modern berbasis Flexbox, CSS Grid, dan desain responsif multi-perangkat.',
+      'Hierarki visual, tipografi web, serta transisi antarmuka yang halus dan konsisten.',
+    ],
+  },
+  {
+    id: 'c6',
+    image: '/images/certificates/c6.svg',
+    code: 'CISCO-HTML-2025',
+    serialNumber: 'Cisco NetAcad × JS Institute',
+    title: 'HTML Essentials',
+    subtitle: 'Statement of Achievement • Semantic Web Foundation',
+    issuer: 'Cisco Networking Academy',
+    partner: 'JS Institute (OpenEDG)',
+    year: '2025',
+    issuedDate: '30 September 2025',
+    validUntil: 'Seumur Hidup',
+    signatory: 'Lynn Bloomer — Director, Cisco Networking Academy',
+    category: 'Web Foundation',
+    verifyUrl: null,
+    accentLabel: 'Statement of Achievement',
+    competencies: [
+      'Penyusunan dokumen HTML terstruktur dan semantik sesuai prinsip aksesibilitas web.',
+      'Penggunaan hyperlink, daftar, tabel terstruktur, dan integrasi elemen multimedia.',
+      'Pembuatan formulir web interaktif dengan validasi dasar serta integrasi CSS & JavaScript.',
+    ],
+  },
+];

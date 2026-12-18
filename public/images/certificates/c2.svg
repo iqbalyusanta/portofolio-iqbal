@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680">
+  <rect width="960" height="680" fill="#18181b"/>
+  <rect x="34" y="34" width="892" height="612" fill="#fafafa"/>
+  <rect x="52" y="52" width="856" height="576" fill="none" stroke="#18181b" stroke-opacity="0.14"/>
+
+  <!-- Top-Right Dicoding Ribbon Banner -->
+  <path d="M694 34 H862 V282 L778 232 L694 282 Z" fill="#18181b"/>
+  <text x="778" y="88" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#ffffff" letter-spacing="1.5">SERTIFIKAT</text>
+  <text x="778" y="110" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#ffffff" letter-spacing="1.5">KOMPETENSI</text>
+  <text x="778" y="132" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#d4d4d8" letter-spacing="1.5">KELULUSAN</text>
+  <circle cx="778" cy="186" r="28" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <text x="778" y="196" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="800" fill="#ffffff">g</text>
+
+  <!-- Brand & Serial -->
+  <text x="92" y="128" font-family="sans-serif" font-size="38" font-weight="800" fill="#18181b" letter-spacing="-1">dicoding</text>
+  <rect x="92" y="170" width="166" height="32" rx="6" fill="#18181b"/>
+  <text x="175" y="191" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#ffffff" letter-spacing="1.5">2VX3RK19JZYQ</text>
+
+  <text x="92" y="242" font-family="sans-serif" font-size="15" fill="#52525b">Diberikan kepada</text>
+  <text x="92" y="294" font-family="sans-serif" font-size="34" font-weight="800" fill="#09090b">Nur Muhammad Iqbal Yusanta</text>
+  <text x="92" y="346" font-family="sans-serif" font-size="15" fill="#52525b">Atas kelulusannya pada kelas</text>
+  <text x="92" y="392" font-family="sans-serif" font-size="26" font-weight="700" fill="#18181b">Belajar Prinsip Pemrograman SOLID</text>
+  <text x="92" y="424" font-family="monospace" font-size="13" fill="#52525b">15 JAM • OOP, RELASI OOP, DESIGN PRINCIPLE &amp; S.O.L.I.D</text>
+
+  <text x="92" y="512" font-family="sans-serif" font-size="15" font-weight="700" fill="#18181b">08 Juni 2024</text>
+  <line x1="92" y1="548" x2="290" y2="548" stroke="#18181b" stroke-opacity="0.35"/>
+  <text x="92" y="572" font-family="sans-serif" font-size="14" font-weight="700" fill="#18181b">Narenda Wicaksono</text>
+  <text x="92" y="592" font-family="sans-serif" font-size="12" fill="#52525b">Chief Executive Officer, Dicoding Indonesia</text>
+
+  <!-- Verification Footer -->
+  <rect x="786" y="468" width="76" height="76" fill="none" stroke="#18181b" stroke-width="1.5"/>
+  <rect x="796" y="478" width="18" height="18" fill="#18181b"/><rect x="832" y="478" width="18" height="18" fill="#18181b"/>
+  <rect x="796" y="514" width="18" height="18" fill="#18181b"/><rect x="828" y="512" width="16" height="16" fill="#18181b"/>
+  <text x="862" y="572" text-anchor="end" font-family="monospace" font-size="11" fill="#3f3f46">dicoding.com/certificates/2VX3RK19JZYQ</text>
+  <text x="862" y="592" text-anchor="end" font-family="monospace" font-size="11" fill="#71717a">Berlaku hingga 08 Juni 2027</text>
+</svg>

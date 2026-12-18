@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg-aq" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111112"/>
+      <stop offset="100%" stop-color="#09090a"/>
+    </linearGradient>
+    <pattern id="dots-aq" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#ffffff" fill-opacity="0.1"/>
+    </pattern>
+    <radialGradient id="halo-aq" cx="56%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg-aq)"/>
+  <rect width="1200" height="750" fill="url(#dots-aq)"/>
+  <rect width="1200" height="750" fill="url(#halo-aq)"/>
+
+  <!-- Architectural frame -->
+  <rect x="64" y="56" width="1072" height="638" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="64" y1="112" x2="1136" y2="112" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="96" cy="84" r="5" fill="#ffffff" fill-opacity="0.35"/>
+  <circle cx="116" cy="84" r="5" fill="#ffffff" fill-opacity="0.18"/>
+  <circle cx="136" cy="84" r="5" fill="#ffffff" fill-opacity="0.1"/>
+  <rect x="440" y="76" width="320" height="16" rx="8" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <!-- Left minimal reasoning column -->
+  <rect x="108" y="154" width="230" height="492" rx="12" fill="#ffffff" fill-opacity="0.025" stroke="#ffffff" stroke-opacity="0.1"/>
+  <rect x="132" y="186" width="110" height="8" rx="4" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="132" y="210" width="178" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="132" y="226" width="144" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.12"/>
+  <line x1="132" y1="262" x2="314" y2="262" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <rect x="132" y="288" width="182" height="64" rx="8" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="154" cy="320" r="6" fill="#ffffff" fill-opacity="0.8"/>
+  <rect x="172" y="311" width="96" height="6" rx="3" fill="#ffffff" fill-opacity="0.45"/>
+  <rect x="172" y="325" width="68" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.18"/>
+
+  <rect x="132" y="370" width="182" height="64" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <circle cx="154" cy="402" r="5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="172" y="394" width="84" height="6" rx="3" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="172" y="408" width="104" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.12"/>
+
+  <rect x="132" y="452" width="182" height="64" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+  <circle cx="154" cy="484" r="5" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="172" y="476" width="98" height="6" rx="3" fill="#ffffff" fill-opacity="0.25"/>
+  <rect x="172" y="490" width="64" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.12"/>
+
+  <!-- Bottom prompt bar -->
+  <rect x="132" y="576" width="182" height="44" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.22"/>
+  <circle cx="292" cy="598" r="13" fill="#ffffff"/>
+  <path d="M288 598 L296 598 M293 594 L297 598 L293 602" fill="none" stroke="#09090a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Main Interactive Knowledge Graph -->
+  <g stroke="#ffffff" fill="none">
+    <!-- Orbit reference rings -->
+    <circle cx="725" cy="395" r="215" stroke-opacity="0.07" stroke-dasharray="4 6"/>
+    <circle cx="725" cy="395" r="132" stroke-opacity="0.11"/>
+
+    <!-- Graph connection curves -->
+    <path d="M 485 265 C 575 265, 625 340, 725 395" stroke-opacity="0.32" stroke-width="1.5"/>
+    <path d="M 475 435 C 575 435, 635 410, 725 395" stroke-opacity="0.45" stroke-width="1.8"/>
+    <path d="M 540 565 C 625 535, 665 450, 725 395" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M 725 395 C 825 335, 865 255, 955 245" stroke-opacity="0.48" stroke-width="1.8"/>
+    <path d="M 725 395 C 840 395, 895 420, 990 420" stroke-opacity="0.32" stroke-width="1.5"/>
+    <path d="M 725 395 C 815 470, 865 555, 945 570" stroke-opacity="0.25" stroke-width="1.2"/>
+    <path d="M 485 265 C 595 190, 815 190, 955 245" stroke-opacity="0.12" stroke-dasharray="5 5"/>
+  </g>
+
+  <!-- Secondary Nodes -->
+  <g>
+    <circle cx="485" cy="265" r="24" fill="#151517" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle cx="485" cy="265" r="6" fill="#ffffff" fill-opacity="0.7"/>
+
+    <circle cx="475" cy="435" r="30" fill="#19191b" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <circle cx="475" cy="435" r="9" fill="#ffffff"/>
+
+    <circle cx="540" cy="565" r="20" fill="#151517" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="540" cy="565" r="5" fill="#ffffff" fill-opacity="0.5"/>
+
+    <circle cx="955" cy="245" r="28" fill="#19191b" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.5"/>
+    <circle cx="955" cy="245" r="8" fill="#ffffff"/>
+
+    <circle cx="990" cy="420" r="22" fill="#151517" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1.5"/>
+    <circle cx="990" cy="420" r="5" fill="#ffffff" fill-opacity="0.75"/>
+
+    <circle cx="945" cy="570" r="20" fill="#151517" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="945" cy="570" r="4.5" fill="#ffffff" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Central Active Core Node -->
+  <circle cx="725" cy="395" r="58" fill="#161618" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.2"/>
+  <circle cx="725" cy="395" r="42" fill="#ffffff"/>
+  <path d="M 725 375 L 730 390 L 745 395 L 730 400 L 725 415 L 720 400 L 705 395 L 720 390 Z" fill="#09090a"/>
+
+  <!-- Subtle corner specs -->
+  <text x="108" y="672" fill="#ffffff" fill-opacity="0.35" font-family="monospace" font-size="11" letter-spacing="3">NODE.GRAPH // ADAPTIVE LEARNING ENGINE</text>
+  <text x="980" y="672" fill="#ffffff" fill-opacity="0.35" font-family="monospace" font-size="11" letter-spacing="3">01 / 2026</text>
+</svg>

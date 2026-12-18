@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg-rpg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121213"/>
+      <stop offset="100%" stop-color="#09090a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg-rpg)"/>
+
+  <!-- Isometric architectural dungeon grid -->
+  <g transform="translate(600, 395)" stroke="#ffffff" fill="none">
+    <!-- Subtle floor projection grid -->
+    <g stroke-opacity="0.09" stroke-width="1">
+      <polygon points="0,-220 340,-50 0,120 -340,-50"/>
+      <line x1="-255" y1="-92" x2="85" y2="78"/>
+      <line x1="-170" y1="-135" x2="170" y2="35"/>
+      <line x1="-85" y1="-177" x2="255" y2="-8"/>
+      <line x1="255" y1="-92" x2="-85" y2="78"/>
+      <line x1="170" y1="-135" x2="-170" y2="35"/>
+      <line x1="85" y1="-177" x2="-255" y2="-8"/>
+    </g>
+
+    <!-- Stepped isometric plinths -->
+    <g transform="translate(-140, -10)">
+      <polygon points="0,-38 68,-4 0,30 -68,-4" fill="#1d1d20" stroke="#ffffff" stroke-opacity="0.45"/>
+      <polygon points="-68,-4 0,30 0,72 -68,38" fill="#121214" stroke="#ffffff" stroke-opacity="0.25"/>
+      <polygon points="68,-4 0,30 0,72 68,38" fill="#17171a" stroke="#ffffff" stroke-opacity="0.32"/>
+    </g>
+
+    <g transform="translate(0, -82)">
+      <polygon points="0,-38 68,-4 0,30 -68,-4" fill="#232327" stroke="#ffffff" stroke-opacity="0.65"/>
+      <polygon points="-68,-4 0,30 0,88 -68,54" fill="#121214" stroke="#ffffff" stroke-opacity="0.3"/>
+      <polygon points="68,-4 0,30 0,88 68,54" fill="#19191c" stroke="#ffffff" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- Illuminated decision monolith -->
+    <g transform="translate(145, -14)">
+      <polygon points="0,-46 72,-10 0,26 -72,-10" fill="#ffffff" stroke="#ffffff"/>
+      <polygon points="-72,-10 0,26 0,98 -72,62" fill="#222225" stroke="#ffffff" stroke-opacity="0.45"/>
+      <polygon points="72,-10 0,26 0,98 72,62" fill="#323236" stroke="#ffffff" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Logic path vector -->
+    <polyline points="-225,35 -140,-10 0,-82 145,-14 245,38" stroke="#ffffff" stroke-width="2" stroke-dasharray="5 4" stroke-opacity="0.85"/>
+    <circle cx="-225" cy="35" r="6" fill="#ffffff"/>
+    <circle cx="245" cy="38" r="7" fill="#121213" stroke="#ffffff" stroke-width="2"/>
+  </g>
+
+  <!-- Minimal decision syntax card in corner -->
+  <g transform="translate(88, 84)">
+    <rect width="260" height="106" rx="10" fill="#151517" stroke="#ffffff" stroke-opacity="0.16"/>
+    <rect x="22" y="26" width="84" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.7"/>
+    <rect x="38" y="48" width="150" height="6" rx="3" fill="#ffffff" fill-opacity="0.28"/>
+    <rect x="38" y="66" width="118" height="6" rx="3" fill="#ffffff" fill-opacity="0.18"/>
+  </g>
+
+  <text x="80" y="690" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">ISOMETRIC LOGIC QUEST // GAMIFIED SYNTAX</text>
+  <text x="1030" y="690" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">03 / 2025</text>
+</svg>

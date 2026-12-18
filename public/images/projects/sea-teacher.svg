@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#0d0d0e"/>
+
+  <!-- Cartographic Meridian Globe Projection -->
+  <g transform="translate(600, 365)" stroke="#ffffff" fill="none">
+    <circle r="240" stroke-opacity="0.26" stroke-width="1.5"/>
+    <circle r="290" stroke-opacity="0.07" stroke-dasharray="4 8"/>
+
+    <!-- Latitude & Meridian Ellipses -->
+    <ellipse rx="240" ry="72" stroke-opacity="0.14"/>
+    <ellipse rx="240" ry="155" stroke-opacity="0.1"/>
+    <ellipse rx="90" ry="240" stroke-opacity="0.14"/>
+    <ellipse rx="178" ry="240" stroke-opacity="0.1"/>
+    <line x1="-240" y1="0" x2="240" y2="0" stroke-opacity="0.18"/>
+    <line x1="0" y1="-240" x2="0" y2="240" stroke-opacity="0.18"/>
+
+    <!-- Southeast Asia Exchange Trajectory Arc -->
+    <path d="M -98 58 Q -20 -95, 118 -46" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M -98 58 Q 25 25, 134 42" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+    <!-- Origin Node: Surakarta, ID -->
+    <circle cx="-98" cy="58" r="18" fill="#0d0d0e" stroke="#ffffff" stroke-opacity="0.45"/>
+    <circle cx="-98" cy="58" r="7" fill="#ffffff"/>
+
+    <!-- Host Exchange Nodes -->
+    <circle cx="118" cy="-46" r="14" fill="#0d0d0e" stroke="#ffffff" stroke-opacity="0.7"/>
+    <circle cx="118" cy="-46" r="5" fill="#ffffff"/>
+
+    <circle cx="134" cy="42" r="10" fill="#0d0d0e" stroke="#ffffff" stroke-opacity="0.45"/>
+    <circle cx="134" cy="42" r="4" fill="#ffffff" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Minimalist Academic Seal Badge in Left Margin -->
+  <g transform="translate(104, 108)">
+    <rect width="190" height="82" rx="10" fill="#141416" stroke="#ffffff" stroke-opacity="0.18"/>
+    <circle cx="38" cy="41" r="16" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="38" cy="41" r="5" fill="#ffffff"/>
+    <rect x="68" y="29" width="90" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.8"/>
+    <rect x="68" y="45" width="64" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.3"/>
+  </g>
+
+  <text x="80" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">SEAMEO BATCH 11 // INTERNATIONAL PEDAGOGY</text>
+  <text x="1030" y="694" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">09 / 2025</text>
+</svg>

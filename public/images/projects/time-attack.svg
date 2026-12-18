@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg-ta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#0b0b0c"/>
+    </linearGradient>
+    <pattern id="grid-ta" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg-ta)"/>
+  <rect width="1200" height="750" fill="url(#grid-ta)"/>
+
+  <!-- Precision Chronometer Dial -->
+  <g transform="translate(460, 375)">
+    <circle r="245" fill="#0f0f10" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle r="218" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="2 8"/>
+    <circle r="188" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1"/>
+
+    <!-- Active countdown arc -->
+    <path d="M 0 -188 A 188 188 0 1 1 -133 133" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Radial precision ticks -->
+    <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.5">
+      <line x1="0" y1="-210" x2="0" y2="-195"/>
+      <line x1="210" y1="0" x2="195" y2="0"/>
+      <line x1="0" y1="210" x2="0" y2="195"/>
+      <line x1="-210" y1="0" x2="-195" y2="0"/>
+      <line x1="148" y1="-148" x2="138" y2="-138"/>
+      <line x1="148" y1="148" x2="138" y2="138"/>
+      <line x1="-148" y1="148" x2="-138" y2="138"/>
+      <line x1="-148" y1="-148" x2="-138" y2="-138"/>
+    </g>
+
+    <!-- Stopwatch top crown -->
+    <rect x="-18" y="-278" width="36" height="24" rx="4" fill="#1b1b1d" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+    <rect x="-8" y="-254" width="16" height="12" fill="#ffffff" fill-opacity="0.4"/>
+
+    <!-- Center pointer -->
+    <line x1="0" y1="24" x2="98" y2="-112" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <circle r="11" fill="#ffffff"/>
+    <circle r="4" fill="#0b0b0c"/>
+  </g>
+
+  <!-- Velocity trajectory & geometric collector tokens -->
+  <path d="M 520 420 C 660 470, 790 360, 1020 215" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+  <!-- Geometric Polyhedron Tokens -->
+  <g transform="translate(820, 325)">
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#1c1c1e" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+    <polyline points="-40,-23 0,0 40,-23" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="0" y2="46" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <g transform="translate(945, 250)">
+    <polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+    <polyline points="-28,-16 0,0 28,-16" fill="none" stroke="#111111" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="0" y1="0" x2="0" y2="32" stroke="#111111" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <g transform="translate(895, 470)">
+    <polygon points="0,-28 24,0 0,28 -24,0" fill="#18181a" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="0" y1="-28" x2="0" y2="28" stroke="#ffffff" stroke-opacity="0.22"/>
+  </g>
+
+  <text x="80" y="690" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">UNITY ENGINE // CHRONOMETRIC COLLECTOR</text>
+  <text x="1030" y="690" fill="#ffffff" fill-opacity="0.38" font-family="monospace" font-size="11" letter-spacing="3">02 / 2026</text>
+</svg>

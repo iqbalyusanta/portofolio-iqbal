@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680">
+  <rect width="960" height="680" fill="#f5f5f3"/>
+  <rect x="28" y="28" width="904" height="624" fill="none" stroke="#18181b" stroke-opacity="0.22" stroke-width="2"/>
+  <g stroke="#18181b" stroke-opacity="0.08" fill="none">
+    <path d="M540 28 Q 740 160 932 220"/>
+    <path d="M590 28 Q 765 145 932 195"/>
+    <path d="M640 28 Q 790 130 932 170"/>
+  </g>
+
+  <text x="82" y="96" font-family="monospace" font-size="14" font-weight="700" fill="#18181b" letter-spacing="2">CISCO NETWORKING ACADEMY  ×  JS INSTITUTE</text>
+  <text x="82" y="172" font-family="sans-serif" font-size="36" font-weight="800" fill="#09090b">Statement of Achievement</text>
+  <text x="82" y="236" font-family="sans-serif" font-size="30" font-weight="800" fill="#27272a" letter-spacing="0.5">NUR MUHAMMAD IQBAL YUSANTA</text>
+
+  <text x="82" y="292" font-family="sans-serif" font-size="18" fill="#3f3f46">has successfully achieved student level credential for completing</text>
+  <text x="82" y="326" font-family="sans-serif" font-size="24" font-weight="800" fill="#09090b">HTML Essentials</text>
+
+  <g font-family="sans-serif" font-size="14" fill="#52525b">
+    <text x="96" y="376">• Create structured &amp; well-formed HTML5 documents with semantic tags</text>
+    <text x="96" y="402">• Build interactive, accessible web pages and structured forms with validation</text>
+    <text x="96" y="428">• Integrate multimedia elements, tables, and CSS/JavaScript architecture</text>
+  </g>
+
+  <rect x="82" y="504" width="96" height="96" rx="14" fill="#18181b"/>
+  <text x="130" y="538" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="1">VERIFIED</text>
+  <text x="130" y="562" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="800" fill="#ffffff">HTML5</text>
+  <text x="130" y="586" text-anchor="middle" font-family="monospace" font-size="9" fill="#a1a1aa">CISCO</text>
+
+  <text x="206" y="592" font-family="monospace" font-size="13" font-weight="700" fill="#18181b">ISSUED ON: SEP 30, 2025</text>
+
+  <line x1="560" y1="546" x2="860" y2="546" stroke="#18181b" stroke-opacity="0.4"/>
+  <text x="560" y="572" font-family="sans-serif" font-size="15" font-weight="700" fill="#18181b">Lynn Bloomer</text>
+  <text x="560" y="594" font-family="sans-serif" font-size="12" fill="#52525b">Director, Cisco Networking Academy</text>
+</svg>

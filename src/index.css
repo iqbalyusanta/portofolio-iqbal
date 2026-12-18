@@ -1,0 +1,222 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom thin minimalist scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(128, 128, 128, 0.35);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(128, 128, 128, 0.6);
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modal-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Hide scrollbars cleanly for horizontal credential track */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* TechText-inspired name treatment */
+.tech-name { position: relative; display: inline-block; isolation: isolate; }
+.tech-name-label {
+  background-image: repeating-linear-gradient(90deg, currentColor 0 3px, transparent 3px 5px);
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: tech-text-flicker 7s ease-in-out infinite;
+}
+.tech-name-sweep {
+  position: absolute; left: -2%; right: -2%; bottom: -7px; height: 1px;
+  background: linear-gradient(90deg, transparent, currentColor 25%, currentColor 75%, transparent);
+  opacity: .45; transform-origin: left; animation: tech-sweep 4.5s ease-in-out infinite;
+}
+@keyframes tech-text-flicker {
+  0%, 88%, 100% { opacity: 1; filter: none; }
+  90% { opacity: .82; filter: drop-shadow(0 0 8px currentColor); }
+  92% { opacity: 1; }
+}
+@keyframes tech-sweep { 0%,100% { transform: scaleX(.25); opacity:.2; } 50% { transform:scaleX(1); opacity:.65; } }
+@media (prefers-reduced-motion: reduce) {
+  .tech-name-label, .tech-name-sweep { animation: none; }
+}
+
+/* Desktop custom cursor: the animated ring/dot in CanvasEffects replaces the OS pointer. */
+@media (pointer: fine) {
+  html, body, a, button, [role="button"] { cursor: none !important; }
+}
+
+/* PixelTrail canvas sits above page content but never intercepts pointer input. */
+.pixel-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .pixel-canvas { display: none; }
+}
+
+.project-accordion-gallery {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  height: clamp(300px, 43vw, 460px);
+  perspective: 1400px;
+}
+.project-accordion-panel {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px;
+  color: #fff;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 15px;
+  background-color: #101012;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: flex-grow .65s cubic-bezier(.22,1,.36,1), filter .45s ease, transform .65s cubic-bezier(.22,1,.36,1), background-position .7s ease;
+  filter: grayscale(.75) brightness(.78);
+  transform: rotateY(-2deg);
+  isolation: isolate;
+}
+.project-accordion-panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(0,0,0,.12), transparent 35%, rgba(0,0,0,.24));
+  opacity: .75;
+  transition: opacity .4s ease;
+}
+.project-accordion-panel.is-active {
+  flex-grow: 4.8;
+  filter: grayscale(0) brightness(1);
+  transform: rotateY(0deg) translateY(-4px);
+  border-color: rgba(255,255,255,.52);
+  box-shadow: 0 24px 60px -35px rgba(0,0,0,.85);
+}
+.project-accordion-panel:hover { filter: grayscale(.1) brightness(.96); }
+.project-accordion-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font: 10px ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .16em;
+  white-space: nowrap;
+  opacity: .85;
+}
+.project-accordion-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  text-shadow: 0 2px 14px rgba(0,0,0,.65);
+}
+.project-accordion-category {
+  font: 9px ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  opacity: .72;
+  white-space: nowrap;
+}
+.project-accordion-title {
+  font-size: clamp(13px, 1.55vw, 22px);
+  font-weight: 850;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.project-accordion-summary {
+  display: none;
+  max-width: 520px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: rgba(255,255,255,.76);
+}
+.project-accordion-panel.is-active .project-accordion-summary { display: block; animation: accordion-caption-in .45s both; }
+.project-accordion-index {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%) rotate(-90deg);
+  font: 700 12px ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .2em;
+  color: rgba(255,255,255,.72);
+  transition: opacity .2s ease;
+}
+.project-accordion-panel.is-active .project-accordion-index { opacity: 0; }
+@keyframes accordion-caption-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 700px) {
+  .project-accordion-gallery { height: 480px; flex-direction: column; }
+  .project-accordion-panel { min-height: 48px; flex-direction: row; align-items: center; padding: 12px 14px; transform: none; }
+  .project-accordion-panel.is-active { flex-grow: 5; }
+  .project-accordion-topline { flex: 0 0 auto; }
+  .project-accordion-caption { margin-left: auto; max-width: 70%; }
+  .project-accordion-title { font-size: 15px; }
+  .project-accordion-summary { font-size: 10px; }
+  .project-accordion-index { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-accordion-panel { transition: none; }
+}
